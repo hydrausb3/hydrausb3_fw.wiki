@@ -1,4 +1,5 @@
 This page is under construction
 
-See https://hydrabus.com/hydrausb3-v1-0-specifications for more details
-
+See following links:
+* https://hydrabus.com/hydrausb3-v1-0-specifications
+* https://github.com/hydrausb3/hydrausb3_fw
