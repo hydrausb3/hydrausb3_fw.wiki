@@ -1,7 +1,6 @@
-# How to build flash and use examples on linux
+# How to build flash and use examples on Linux
 
-## Build the firmware source code for HydraUSB3 (CH569W MCU)
-
+## Build the firmware source code for HydraUSB3(CH569W MCU) with MounRiver_Studio_Community_Linux_x64
 ### Prerequisites
 * It is recommended to use MounRiver Studio "RISC-V IDE (Community)" to build the source code 
   * See http://www.mounriver.com/download
