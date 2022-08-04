@@ -54,30 +54,11 @@ make
 1. The PC shall detect the WCH CH569W Bootloader (enumeration with USB2 HS)
    * You can check it is well recognized with `lsusb` which shall find "ID 4348:55e0 WinChipHead"
    * Note after 10s of inactivity the bootloader exit and run the program
-     * You can just reset the board to re-enter in bootloader by pressing & releasing `3V3 DISABLE` button(at left of USB3 connector)
+     * You can just reset the board to re-enter in bootloader by pressing(1s) & releasing `3V3 DISABLE` button(at left of USB3 connector)
 1. Launch(quickly to avoid 10s timeout) `wch-isp` to flash(and verify) the hydrausb3_fw example (here `HydraUSB3_Blink_ULED`)
    * `sudo ./wch-isp -v flash ~/hydrausb3_fw/HydraUSB3_Blink_ULED/obj/HydraUSB3_Blink_ULED.bin`
-1. The expected output shall be similar to that output(date/time are removed for clarity and libusb version replaced by XX):
-```
-Start time
-(0.000 s) Using libusb vXX.XX.XX
-(0.004 s) Found chip: CH569 [0x1069] Flash 448K
-(0.005 s) Chip uid: 84 97 3B 26 3B 38 FA F5
-(0.006 s) bootloader: v2.7
-(0.008 s) Flash file: /home/ben/hydrausb3_fw/HydraUSB3_Blink_ULED/obj/HydraUSB3_Blink_ULED.bin
-(0.008 s) File length: 1904 (size aligned: 1920)
-(0.008 s) isp_flash start (max sectors=1792)
-(0.008 s) cmd_erase 8 sectors start
-(0.025 s) cmd_erase end
-(0.025 s) cmd_program start
-(0.073 s) cmd_program end with success
-(0.073 s) isp_flash end
-(0.073 s) isp_verify start
-(0.109 s) isp_verify end with success
-End time (Duration 0.109 s)
-```
 1. On HydraUSB3 Remove the Jumper on `Flash Mode P3`
-1. On HydraUSB3 Press & Release the `3V3 DISABLE` button(at left of USB3 connector) to reset the board
+1. On HydraUSB3 Press(1s) & Release the `3V3 DISABLE` button(at left of USB3 connector) to reset the board
 * The HydraUSB3 board shall execute the HydraUSB3_Blink_ULED firmware example by blinking the ULED
   * Note: If you press UBTN the ULED blink very fast
 
