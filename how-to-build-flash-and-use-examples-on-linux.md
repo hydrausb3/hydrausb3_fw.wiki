@@ -16,7 +16,7 @@ cd ~
 git clone https://github.com/hydrausb3/hydrausb3_fw.git
 ```
 
-#### Import examples project(s) in MounRiver Studio (it is based on Eclipse IDE)
+#### Import and build the examples projects in MounRiver Studio (it is based on Eclipse IDE)
 * Launch MounRiver Studio Community
   * Select a directory workspace (use the default one)
   * Select Menu `File` => `Import...`
