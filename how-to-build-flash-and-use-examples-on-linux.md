@@ -48,7 +48,7 @@ cd ~
 cd wch-isp
 make
 ```
-### Flash hydrausb3_fw example(*.bin) with wch-isp
+### Flash and use hydrausb3_fw example
 1. On HydraUSB3 (disconnect any cable/power supply) and add a Jumper on `Flash Mode P3`
 1. Connect “USB A Male to USB A male cable” to HydraUSB3 then the other side to PC(USB2 or USB3 port)
 1. The PC shall detect the WCH CH569W Bootloader (enumeration with USB2 HS)
