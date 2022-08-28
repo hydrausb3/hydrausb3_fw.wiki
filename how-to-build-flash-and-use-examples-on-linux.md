@@ -1,1 +1,55 @@
-WIP
+# How to build flash and use examples on Linux with MRS_Toolchain_Linux_x64_V1.50(Toolchain&Debugger)
+
+## Build the firmware source code for HydraUSB3(CH569W MCU) with MRS_Toolchain_Linux_x64_V1.50(Toolchain&Debugger)
+### Prerequisites
+* Download [MRS_Toolchain_Linux_x64_V1.50.tar.xz](http://file.mounriver.com/tools/MRS_Toolchain_Linux_x64_V1.50.tar.xz)
+  * Extract the archive and install it like described in the README
+* Start a Terminal emulator
+* Add the path to "RISC-V Embedded GCC" bin directory
+  * `PATH=$PATH:~/MRS_Toolchain_Linux_x64_V1.50/RISC-V\ Embedded\ GCC/bin`
+* Prerequisites
+  * Install git
+    * `sudo apt install git`
+
+#### Clone the hydrausb3_fw repository with git
+```
+cd ~
+git clone --recursive https://github.com/hydrausb3/hydrausb3_fw.git
+```
+* Change current directory to firmware example (here HydraUSB3_Blink_ULED)
+  * `cd ~/hydrausb3_fw/HydraUSB3_Blink_ULED`
+* Clean and build the firmware example
+  * `make clean all`
+* The flashable firmware with `wch-isp` (*.bin) is available in `~/hydrausb3_fw/HydraUSB3_Blink_ULED/build/HydraUSB3_Blink_ULED.bin`
+
+## Flash and use hydrausb3_fw example(s)
+
+### Prerequisites
+* Install pkg-config and libusb-1.0-0-dev
+  * `sudo apt-get install pkg-config libusb-1.0-0-dev`
+
+### Clone wch-isp repository with git
+```
+cd ~
+git clone --recursive https://github.com/hydrausb3/wch-isp.git
+```
+### Build wch-isp code
+```
+cd ~
+cd wch-isp
+make
+```
+### Flash and use hydrausb3_fw example
+1. On HydraUSB3 (disconnect any cable/power supply) and add a Jumper on `Flash Mode P3`
+1. Connect “USB A Male to USB A male cable” to HydraUSB3 then the other side to PC(USB2 or USB3 port)
+1. The PC shall detect the WCH CH569W Bootloader (enumeration with USB2 HS)
+   * You can check it is well recognized with `lsusb` which shall find "ID 4348:55e0 WinChipHead"
+   * Note after 10s of inactivity the bootloader exit and run the program
+     * You can just reset the board to re-enter in bootloader by pressing(1s) & releasing `3V3 DISABLE` button(at left of USB3 connector)
+1. Launch(quickly to avoid 10s timeout) `wch-isp` to flash(and verify) the hydrausb3_fw example (here `HydraUSB3_Blink_ULED`)
+   * `sudo ./wch-isp -v flash ~/hydrausb3_fw/HydraUSB3_Blink_ULED/obj/HydraUSB3_Blink_ULED.bin`
+1. On HydraUSB3 Remove the Jumper on `Flash Mode P3`
+1. On HydraUSB3 Press(1s) & Release the `3V3 DISABLE` button(at left of USB3 connector) to reset the board
+* The HydraUSB3 board shall execute the HydraUSB3_Blink_ULED firmware example by blinking the ULED
+  * Note: If you press UBTN the ULED blink very fast
+
