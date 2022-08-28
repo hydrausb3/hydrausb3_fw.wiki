@@ -12,7 +12,7 @@ It is recommended to use MounRiver Studio "Embedded RISC-V IDE" or "RISC-V IDE (
     * `pacman -S --needed base-devel mingw-w64-x86_64-toolchain git`
 
 ### Clone the hydrausb3_fw repository with git
-* Start mingw64
+* Start `mingw64`
 ```
 cd ~
 git clone --recursive https://github.com/hydrausb3/hydrausb3_fw.git
@@ -34,25 +34,13 @@ git clone --recursive https://github.com/hydrausb3/hydrausb3_fw.git
     * Right click on the highlighted project and choose `Build Project` or `Build Projects`
     * If all is ok the project shall build fine and display in `Console` "Build Finished. 0 errors, 0 warnings."
 
-### How to flash the firmware for HydraUSB3(CH569 MCU) with In-system programming(ISP) tool(over USB)
-#### Windows with MounRiver Studio IDE
-* Windows 10 x64 + MounRiver Studio V181 execute menu Tools => WCH In-System Programmer
-  * See also https://github.com/hydrausb3/wch-isp
-* Windows 10 x64 + MounRiver Studio Community Win V120 does not include WCHISPTool / wch-isp so it shall be downloaded and installed
-  * See https://github.com/hydrausb3/wch-isp
-     * It is the recommended to use the open source multiplatform(Linux&Windows) command line tool wch-isp to flash the HydraUSB3 CH569W chipset
-  	 * Example usage: wch-isp.exe -vr flash fullpath/file.bin
-  	 * Example usage with HydraUSB3_Blink_ULED with MSYS2/MINGW64: 
-	   * `./wch-isp -vr flash ~/hydrausb3_fw/HydraUSB3_Blink_ULED/build/HydraUSB3_Blink_ULED.bin`	 
-  * See alternative application https://www.wch.cn/downloads/WCHISPTool_Setup_exe.html
-
 ## Flash and use hydrausb3_fw example(s) with wch-isp with [MSYS2/MINGW64](https://www.msys2.org/)
 ### Prerequisites
 * Install pkg-config and libusb-1.0-0-dev
   * `pacman -S mingw-w64-x86_64-pkgconf mingw-w64-x86_64-libusb`
 
 ### Clone & build wch-isp
-* Start mingw64
+* Start `mingw64`
 ```
 cd ~
 git clone --recursive https://github.com/hydrausb3/wch-isp.git
