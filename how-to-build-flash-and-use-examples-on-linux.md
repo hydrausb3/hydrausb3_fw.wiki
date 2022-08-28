@@ -1,12 +1,16 @@
-# How to build flash and use examples on Linux with MRS_Toolchain_Linux_x64_V1.50(Toolchain&Debugger) from shell
+# How to build flash and use examples on Linux with shell
 
-## Build the firmware source code for HydraUSB3(CH569W MCU) with MRS_Toolchain_Linux_x64_V1.50(Toolchain&Debugger) from shell
+## Build the firmware source code for HydraUSB3(CH569W MCU) with MRS_Toolchain_Linux_x64_V1.50(Toolchain&Debugger) or MounRiver_Studio_Community_Linux_x64_V120(RISC-V IDE Community) from shell
 ### Prerequisites
 * Download [MRS_Toolchain_Linux_x64_V1.50.tar.xz](http://file.mounriver.com/tools/MRS_Toolchain_Linux_x64_V1.50.tar.xz)
   * Extract the archive and install it like described in the README
+  * Alternatively you can download [MounRiver_Studio_Community_Linux_x64_V120.tar.xz](http://file.mounriver.com/upgrade/MounRiver_Studio_Community_Linux_x64_V120.tar.xz)
+    * Extract the archive and install it like described in the README
 * Start a Terminal emulator
-* Add the path to "RISC-V Embedded GCC" bin directory
+* Add the path to "RISC-V Embedded GCC" bin directory for MRS_Toolchain_Linux_x64_V1.50
   * `PATH=$PATH:~/MRS_Toolchain_Linux_x64_V1.50/RISC-V\ Embedded\ GCC/bin`
+  * Alternatively add the path to "RISC-V Embedded GCC" bin directory for MounRiver_Studio_Community_Linux_x64_V120
+    * `PATH=$PATH:~/MounRiver_Studio_Community_Linux_x64_V120/MRS_Community/toolchain/RISC-V\ Embedded\ GCC/bin`
 * Prerequisites
   * Install git
     * `sudo apt install git`
