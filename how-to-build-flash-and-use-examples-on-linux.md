@@ -7,9 +7,9 @@
   * Alternatively you can download [MounRiver_Studio_Community_Linux_x64_V120.tar.xz](http://file.mounriver.com/upgrade/MounRiver_Studio_Community_Linux_x64_V120.tar.xz)
     * Extract the archive and install it like described in the README
 * Start a Terminal emulator
-* Add the path to "RISC-V Embedded GCC" bin directory for MRS_Toolchain_Linux_x64_V1.50
+* Add the path to "RISC-V Embedded GCC" bin directory for **MRS_Toolchain_Linux_x64_V1.50**
   * `PATH=$PATH:~/MRS_Toolchain_Linux_x64_V1.50/RISC-V\ Embedded\ GCC/bin`
-  * Alternatively add the path to "RISC-V Embedded GCC" bin directory for MounRiver_Studio_Community_Linux_x64_V120
+  * Alternatively add the path to "RISC-V Embedded GCC" bin directory for **MounRiver_Studio_Community_Linux_x64_V120**
     * `PATH=$PATH:~/MounRiver_Studio_Community_Linux_x64_V120/MRS_Community/toolchain/RISC-V\ Embedded\ GCC/bin`
 * Prerequisites
   * Install git
@@ -47,7 +47,7 @@ make
 1. On HydraUSB3 (disconnect any cable/power supply) and add a Jumper on `Flash Mode P3`
 1. Connect “USB A Male to USB A male cable” to HydraUSB3 then the other side to PC(USB2 or USB3 port)
 1. The PC shall detect the WCH CH569W Bootloader (enumeration with USB2 HS)
-   * You can check it is well recognized with `lsusb` which shall find "ID 4348:55e0 WinChipHead"
+   * You can check it is well recognized with `lsusb` which shall find `ID 4348:55e0 WinChipHead`
    * Note after 10s of inactivity the bootloader exit and run the program
      * You can just reset the board to re-enter in bootloader by pressing(1s) & releasing `3V3 DISABLE` button(at left of USB3 connector)
 1. Launch(quickly to avoid 10s timeout) `wch-isp` to flash(and verify) the hydrausb3_fw example (here `HydraUSB3_Blink_ULED`)
