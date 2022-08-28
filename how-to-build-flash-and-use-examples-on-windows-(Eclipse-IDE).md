@@ -50,7 +50,20 @@ git clone --recursive https://github.com/hydrausb3/hydrausb3_fw.git
 	   * `./wch-isp -vr flash ~/hydrausb3_fw/HydraUSB3_Blink_ULED/build/HydraUSB3_Blink_ULED.bin`	 
   * See alternative application https://www.wch.cn/downloads/WCHISPTool_Setup_exe.html
 
-#### Flash and use hydrausb3_fw example
+## Flash and use hydrausb3_fw example(s) with wch-isp with [MSYS2/MINGW64](https://www.msys2.org/)
+### Prerequisites
+* Install pkg-config and libusb-1.0-0-dev
+  * `pacman -S mingw-w64-x86_64-pkgconf mingw-w64-x86_64-libusb`
+
+### Clone & build wch-isp
+* Start mingw64
+```
+cd ~
+git clone --recursive https://github.com/hydrausb3/wch-isp.git
+cd wch-isp
+make
+```
+### Flash and use hydrausb3_fw example
 1. On HydraUSB3 (disconnect any cable/power supply) and add a Jumper on `Flash Mode P3`
 1. Connect “USB A Male to USB A male cable” to HydraUSB3 then the other side to PC(USB2 or USB3 port)
 1. The PC shall detect the WCH CH569W Bootloader (enumeration with USB2 HS)
