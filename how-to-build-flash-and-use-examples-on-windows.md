@@ -40,7 +40,7 @@ git clone --recursive https://github.com/hydrausb3/hydrausb3_fw.git
 cd ~
 git clone --recursive https://github.com/hydrausb3/wch-isp.git
 cd wch-isp
-make
+make clean all
 ```
 ### Flash and use hydrausb3_fw example
 1. On HydraUSB3 (disconnect any cable/power supply) and add a Jumper on `Flash Mode P3`
