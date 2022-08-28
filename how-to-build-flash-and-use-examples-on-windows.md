@@ -58,10 +58,19 @@ make
 1. On HydraUSB3 (disconnect any cable/power supply) and add a Jumper on `Flash Mode P3`
 1. Connect “USB A Male to USB A male cable” to HydraUSB3 then the other side to PC(USB2 or USB3 port)
 1. The PC shall detect the WCH CH569W Bootloader (enumeration with USB2 HS)
+   * Download & Execute [Zadig 2.7](https://github.com/pbatard/libwdi/releases/download/v1.4.1/zadig-2.7.exe)
+     * Install driver "WinUSB" with Zadig for the `USB ID 4348 55E0`
+       * Note after 10s of inactivity the bootloader exit and run the program
+         * You can just reset the board to re-enter in bootloader by pressing(1s) & releasing `3V3 DISABLE` button(at left of USB3 connector)
    * You can check it is well recognized with windows `PowerShell` with command `Get-PnpDevice -PresentOnly | Where-Object { $_.InstanceId -match '^USB\\VID_4348' } | Format-List` which shall find 
 ```
+...
 HardwareID                  : {USB\VID_4348&PID_55E0&REV_2700, USB\VID_4348&PID_55E0}
 Manufacturer                : WinChipHead
+PNPClass                    : USBDevice
+Present                     : True
+Service                     : WinUSB
+...
 ```
    * Note after 10s of inactivity the bootloader exit and run the program
      * You can just reset the board to re-enter in bootloader by pressing(1s) & releasing `3V3 DISABLE` button(at left of USB3 connector)
