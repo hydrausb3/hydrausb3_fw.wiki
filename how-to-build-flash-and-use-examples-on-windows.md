@@ -62,16 +62,11 @@ make
      * Install driver "WinUSB" with Zadig for the `USB ID 4348 55E0`
        * Note after 10s of inactivity the bootloader exit and run the program
          * You can just reset the board to re-enter in bootloader by pressing(1s) & releasing `3V3 DISABLE` button(at left of USB3 connector)
-   * You can check it is well recognized with windows `PowerShell` with command `Get-PnpDevice -PresentOnly | Where-Object { $_.InstanceId -match '^USB\\VID_4348' } | Format-List` which shall find 
-```
-...
-HardwareID                  : {USB\VID_4348&PID_55E0&REV_2700, USB\VID_4348&PID_55E0}
+   * You can check it is well recognized with windows `PowerShell` with command `Get-PnpDevice -PresentOnly | Where-Object { $_.InstanceId -match '^USB\\VID_4348' } | Format-List` which shall find `HardwareID                  : {USB\VID_4348&PID_55E0&REV_2700, USB\VID_4348&PID_55E0}
 Manufacturer                : WinChipHead
 PNPClass                    : USBDevice
 Present                     : True
-Service                     : WinUSB
-...
-```
+Service                     : WinUSB`
    * Note after 10s of inactivity the bootloader exit and run the program
      * You can just reset the board to re-enter in bootloader by pressing(1s) & releasing `3V3 DISABLE` button(at left of USB3 connector)
 1. Launch(quickly to avoid 10s timeout) `wch-isp` to flash(and verify) the hydrausb3_fw example (here `HydraUSB3_Blink_ULED`)
