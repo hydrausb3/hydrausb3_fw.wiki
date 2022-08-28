@@ -17,9 +17,9 @@ git clone --recursive https://github.com/hydrausb3/hydrausb3_fw.git
 #### Windows 10 x64 + MounRiver Studio V181 / MounRiver Studio Community Win V120 with [MSYS2/MINGW64](https://www.msys2.org/)
 * Start mingw64
 * Add the path to "RISC-V Embedded GCC" bin directory
-  * For MounRiver Studio V181
+  * For **MounRiver Studio V181(or more)**
     * `PATH="/c/MounRiver/MounRiver_Studio/toolchain/RISC-V Embedded GCC/bin/":$PATH`
-  * For MounRiver Studio Community Win V120
+  * For **MounRiver Studio Community Win V120(or more)**
     * `PATH="/c/MounRiver/MRS_Community/toolchain/RISC-V Embedded GCC/bin/":$PATH`
 * Change current directory to firmware example (here HydraUSB3_Blink_ULED)
   * `cd ~/hydrausb3_fw/HydraUSB3_Blink_ULED`
