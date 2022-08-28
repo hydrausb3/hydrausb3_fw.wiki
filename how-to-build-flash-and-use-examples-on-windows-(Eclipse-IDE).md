@@ -1,5 +1,5 @@
 # How to build flash and use examples on Windows with MounRiver Studio IDE
-## Build the firmware source code for HydraUSB3(CH569W MCU) with with MounRiver Studio IDE
+## Build the firmware source code for HydraUSB3(CH569W MCU) with MounRiver Studio IDE
 ### How to build the firmware source code for HydraUSB3(CH569 MCU) with MounRiver Studio(Eclipse based) IDE
 It is recommended to use MounRiver Studio "Embedded RISC-V IDE" or "RISC-V IDE (Community)" to build the source code 
 * See http://www.mounriver.com/download
