@@ -5,14 +5,10 @@
 ### Prerequisites
 * Install [MSYS2/MINGW64](https://www.msys2.org/)
   * Follow all the steps including "Now MSYS2 is ready for you. You will probably want to install some tools and the mingw-w64 GCC to start compiling:" 
-    * `pacman -S --needed base-devel mingw-w64-x86_64-toolchain`
-* Start mingw64
-* Prerequisites
-  * Install git
-    * `pacman -S git`
+    * `pacman -S --needed base-devel mingw-w64-x86_64-toolchain git`
 
 ### Clone the hydrausb3_fw repository with git
-* Start mingw64
+* Start `mingw64`
 ```
 cd ~
 git clone --recursive https://github.com/hydrausb3/hydrausb3_fw.git
@@ -34,11 +30,12 @@ git clone --recursive https://github.com/hydrausb3/hydrausb3_fw.git
 ## Flash and use hydrausb3_fw example(s)
 
 ### Prerequisites
+* Start `mingw64`
 * Install pkg-config and libusb-1.0-0-dev
   * `pacman -S mingw-w64-x86_64-pkgconf mingw-w64-x86_64-libusb`
 
 ### Clone & build wch-isp
-* Start mingw64
+* Start `mingw64`
 ```
 cd ~
 git clone --recursive https://github.com/hydrausb3/wch-isp.git
