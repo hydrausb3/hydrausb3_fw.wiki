@@ -1,6 +1,6 @@
-# How to build flash and use examples on Linux with MRS_Toolchain_Linux_x64_V1.50(Toolchain&Debugger)
+# How to build flash and use examples on Linux with MRS_Toolchain_Linux_x64_V1.50(Toolchain&Debugger) from shell
 
-## Build the firmware source code for HydraUSB3(CH569W MCU) with MRS_Toolchain_Linux_x64_V1.50(Toolchain&Debugger)
+## Build the firmware source code for HydraUSB3(CH569W MCU) with MRS_Toolchain_Linux_x64_V1.50(Toolchain&Debugger) from shell
 ### Prerequisites
 * Download [MRS_Toolchain_Linux_x64_V1.50.tar.xz](http://file.mounriver.com/tools/MRS_Toolchain_Linux_x64_V1.50.tar.xz)
   * Extract the archive and install it like described in the README
