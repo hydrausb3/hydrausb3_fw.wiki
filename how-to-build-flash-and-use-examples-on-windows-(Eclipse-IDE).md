@@ -9,11 +9,7 @@ It is recommended to use MounRiver Studio "Embedded RISC-V IDE" or "RISC-V IDE (
 ### Prerequisites
 * Install [MSYS2/MINGW64](https://www.msys2.org/)
   * Follow all the steps including "Now MSYS2 is ready for you. You will probably want to install some tools and the mingw-w64 GCC to start compiling:" 
-    * `pacman -S --needed base-devel mingw-w64-x86_64-toolchain`
-* Start mingw64
-* Prerequisites
-  * Install git
-    * `pacman -S git`
+    * `pacman -S --needed base-devel mingw-w64-x86_64-toolchain git`
 
 ### Clone the hydrausb3_fw repository with git
 * Start mingw64
