@@ -40,7 +40,7 @@ git clone --recursive https://github.com/hydrausb3/hydrausb3_fw.git
 ### Clone wch-isp repository with git
 ```
 cd ~
-git clone https://github.com/hydrausb3/wch-isp.git
+git clone --recursive https://github.com/hydrausb3/wch-isp.git
 ```
 ### Build wch-isp code
 ```
