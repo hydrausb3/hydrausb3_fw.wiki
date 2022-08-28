@@ -1,3 +1,8 @@
+### Getting Started with HydraUSB3
+
+See main repository
+* https://github.com/hydrausb3
+
 See following links:
 * https://hydrabus.com/hydrausb3-v1-0-specifications
 * https://github.com/hydrausb3/hydrausb3_fw
