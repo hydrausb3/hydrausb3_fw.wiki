@@ -12,7 +12,7 @@
 #### Clone the hydrausb3_fw repository with git
 ```
 cd ~
-git clone https://github.com/hydrausb3/hydrausb3_fw.git
+git clone --recursive https://github.com/hydrausb3/hydrausb3_fw.git
 ```
 
 #### Import and build the examples projects in MounRiver Studio (it is based on Eclipse IDE)
