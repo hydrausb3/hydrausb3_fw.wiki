@@ -6,6 +6,7 @@ See main repository
 See following links:
 * https://hydrabus.com/hydrausb3-v1-0-specifications
 * https://github.com/hydrausb3/hydrausb3_fw
+* Join Official HydraUSB3 Discord Server: https://discord.gg/6DCVURV5c2
 
 ### How to build/flash and use firmwares examples / source code for HydraUSB3(CH569 MCU)
 For Linux:
