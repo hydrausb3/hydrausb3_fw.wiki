@@ -6,8 +6,6 @@
 * Download [MounRiver_Studio_Community_Win_V130.zip](http://file.mounriver.com/upgrade/MounRiver_Studio_Community_Win_V130.zip)
   * MounRiver_Studio_Community_Win_V130.zip sha256 shall be equal to **2d0f24426841ab01d7912c0a732c74c1aca24bf77c6ad580f3ae6d6b513c53bb**
   * Extract and Install it
-  * Alternatively you can download [MounRiver_Studio_Setup_V181.zip](http://file.mounriver.com/upgrade/MounRiver_Studio_Setup_V181.zip)
-    * Extract and Install it
 * Install [MSYS2/MINGW64](https://www.msys2.org/)
   * Follow all the steps including "Now MSYS2 is ready for you. You will probably want to install some tools and the mingw-w64 GCC to start compiling:" 
     * `pacman -S --needed base-devel mingw-w64-x86_64-toolchain git`
@@ -19,13 +17,11 @@ cd ~
 git clone --recursive https://github.com/hydrausb3/hydrausb3_fw.git
 ```
 
-#### Windows 10 x64 + MounRiver Studio Community Win V120 / MounRiver Studio V181 with [MSYS2/MINGW64](https://www.msys2.org/)
+#### Windows 10 x64 + MounRiver Studio Community Win V130 with [MSYS2/MINGW64](https://www.msys2.org/)
 * Start mingw64
 * Add the path to "RISC-V Embedded GCC" bin directory
-  * For **MounRiver Studio Community Win V120(or more)**
+  * For **MounRiver Studio Community Win V130(or more)**
     * `PATH="/c/MounRiver/MRS_Community/toolchain/RISC-V Embedded GCC/bin/":$PATH`
-  * For **MounRiver Studio V181(or more)**
-    * `PATH="/c/MounRiver/MounRiver_Studio/toolchain/RISC-V Embedded GCC/bin/":$PATH`
 * Change current directory to firmware example (here HydraUSB3_Blink_ULED)
   * `cd ~/hydrausb3_fw/HydraUSB3_Blink_ULED`
 * Clean and build the firmware example
