@@ -4,7 +4,7 @@
 
 ### Prerequisites
 * Download [MounRiver_Studio_Community_Win_V130.zip](http://file.mounriver.com/upgrade/MounRiver_Studio_Community_Win_V130.zip)
-  * MounRiver_Studio_Community_Win_V130.zip sha256 shall be equal to **2d0f24426841ab01d7912c0a732c74c1aca24bf77c6ad580f3ae6d6b513c53bb  **
+  * MounRiver_Studio_Community_Win_V130.zip sha256 shall be equal to **2d0f24426841ab01d7912c0a732c74c1aca24bf77c6ad580f3ae6d6b513c53bb**
   * Extract and Install it
   * Alternatively you can download [MounRiver_Studio_Setup_V181.zip](http://file.mounriver.com/upgrade/MounRiver_Studio_Setup_V181.zip)
     * Extract and Install it
