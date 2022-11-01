@@ -3,7 +3,7 @@
 ### How to build the firmware source code for HydraUSB3(CH569 MCU) with MSY2/MINGW64 shell
 
 ### Prerequisites
-* Download [MounRiver_Studio_Community_Win_V120.zip](http://file.mounriver.com/upgrade/MounRiver_Studio_Community_Win_V120.zip)
+* Download [MounRiver_Studio_Community_Win_V130.zip](http://file.mounriver.com/upgrade/MounRiver_Studio_Community_Win_V130.zip)
   * Extract and Install it
   * Alternatively you can download [MounRiver_Studio_Setup_V181.zip](http://file.mounriver.com/upgrade/MounRiver_Studio_Setup_V181.zip)
     * Extract and Install it
