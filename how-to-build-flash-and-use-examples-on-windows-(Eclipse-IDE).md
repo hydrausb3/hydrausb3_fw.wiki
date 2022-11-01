@@ -4,7 +4,8 @@
 It is recommended to use MounRiver Studio "Embedded RISC-V IDE" or "RISC-V IDE (Community)" to build the source code 
 * See http://www.mounriver.com/download
 * Windows 10 x64 + MounRiver Studio V181 tested with success
-* Windows 10 x64 + MounRiver Studio Community Win V120 tested with success
+* Windows 10 x64 + MounRiver Studio Community Win V130 tested with success
+  * MounRiver_Studio_Community_Win_V130.zip sha256 shall be equal to **2d0f24426841ab01d7912c0a732c74c1aca24bf77c6ad580f3ae6d6b513c53bb**
 
 ### Prerequisites
 * Install [MSYS2/MINGW64](https://www.msys2.org/)
