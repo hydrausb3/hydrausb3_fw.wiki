@@ -3,7 +3,6 @@
 ### How to build the firmware source code for HydraUSB3(CH569 MCU) with MounRiver Studio(Eclipse based) IDE
 It is recommended to use MounRiver Studio "Embedded RISC-V IDE" or "RISC-V IDE (Community)" to build the source code 
 * See http://www.mounriver.com/download
-* Windows 10 x64 + MounRiver Studio V181 tested with success
 * Windows 10 x64 + MounRiver Studio Community Win V130 tested with success
   * MounRiver_Studio_Community_Win_V130.zip sha256 shall be equal to **2d0f24426841ab01d7912c0a732c74c1aca24bf77c6ad580f3ae6d6b513c53bb**
 
@@ -20,7 +19,7 @@ git clone --recursive https://github.com/hydrausb3/hydrausb3_fw.git
 ```
 
 ### Import examples project(s) in MounRiver Studio (it is based on Eclipse IDE)
-* Launch MounRiver Studio (any version MounRiver Studio V181 or MounRiver Studio Community V120 the interface is the same)
+* Launch MounRiver Studio
   * Select a directory workspace (use the default one)
   * Select Menu `File` => `Import...`
     * In Import Windows choose `General` => `Existing Projects into Workspace`
