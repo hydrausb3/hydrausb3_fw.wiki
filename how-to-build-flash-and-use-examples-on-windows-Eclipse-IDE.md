@@ -17,6 +17,9 @@ It is recommended to use MounRiver Studio "Embedded RISC-V IDE" or "RISC-V IDE (
 cd ~
 git clone --recursive https://github.com/hydrausb3/hydrausb3_fw.git
 ```
+Note: 
+By default mingw64 directory with home/user is in C:\msys64 (if you have respected the installation using default directory for msys2)
+* To know the path from mingw64 shell to full windows path just do a right click on "mingw64 shortcut"(on your desktop) an do "Open file location" that path will corresponds to the root directory in mingw64 shell (corresponding to msys2 directory in fact which include your home, mingw64 ...)
 
 ### Import examples project(s) in MounRiver Studio (it is based on Eclipse IDE)
 * Launch MounRiver Studio
