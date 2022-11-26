@@ -4,7 +4,7 @@
 ### Prerequisites
 * It is recommended to use MounRiver Studio "RISC-V IDE (Community)" to build the source code 
   * See http://www.mounriver.com/download
-* Tested on Ubuntu 20.04 LTS x64 + [MounRiver_Studio_Community_Linux_x64_V130.tar.xz](http://file.mounriver.com/upgrade/MounRiver_Studio_Community_Linux_x64_V130.tar.xz)
+* Tested on Ubuntu x64 22.04 LTS & 20.04 LTS(does not work on ArchLinux) + [MounRiver_Studio_Community_Linux_x64_V130.tar.xz](http://file.mounriver.com/upgrade/MounRiver_Studio_Community_Linux_x64_V130.tar.xz)
   * MounRiver_Studio_Community_Linux_x64_V130.tar.xz sha256 shall be equal to **dd692f617b1c67a66d27a85d3e19e65668e8f462df7a732d6cd40803d663c762**
   * Extract the archive and install it like described in the README
 * Install git
