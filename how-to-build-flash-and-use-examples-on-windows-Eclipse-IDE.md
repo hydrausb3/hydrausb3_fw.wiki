@@ -58,7 +58,7 @@ make
      * Install driver "WinUSB" with Zadig for the `USB ID 4348 55E0`
        * Note after 10s of inactivity the bootloader exit and run the program
          * You can just reset the board to re-enter in bootloader by pressing(1s) & releasing `3V3 DISABLE` button(at left of USB3 connector)
-         * During Install with Zadig it is advised to reboot the bootloader (by pressing(1s) & releasing `3V3 DISABLE` button at left of USB3 connector) each 5s until the Zadig driver install is done else it will fail if it does not detect the board in bootloader mode You can just reset the board to re-enter in bootloader
+         * During Install with Zadig it is advised to reboot the bootloader (by pressing(1s) & releasing `3V3 DISABLE` button at left of USB3 connector) each 5s until the Zadig driver install is done else it will fail if it does not detect the board in bootloader mode.
    * You can check it is well recognized with windows `PowerShell` with command `Get-PnpDevice -PresentOnly | Where-Object { $_.InstanceId -match '^USB\\VID_4348' } | Format-List` which shall find `HardwareID                  : {USB\VID_4348&PID_55E0&REV_2700, USB\VID_4348&PID_55E0}
 Manufacturer                : WinChipHead
 PNPClass                    : USBDevice
