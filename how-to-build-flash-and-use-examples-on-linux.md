@@ -3,7 +3,10 @@
 ## Build the firmware source code for HydraUSB3(CH569W MCU) with MRS_Toolchain_Linux_x64_V1.50(Toolchain&Debugger) or MounRiver_Studio_Community_Linux_x64_V120(RISC-V IDE Community) from shell
 ### Prerequisites
 * Tested on Ubuntu x64 22.04 LTS & 20.04 LTS(does not work on ArchLinux)
-* Download [MRS_Toolchain_Linux_x64_V1.50.tar.xz](http://file.mounriver.com/tools/MRS_Toolchain_Linux_x64_V1.50.tar.xz)
+* Download open source GCC RISC-V v12.2.0 from https://github.com/hydrausb3/riscv-none-elf-gcc-xpack/releases
+  * Extract the archive and add the bin directory to your PATH
+  * `PATH=$PATH:~/xpack-riscv-none-elf-gcc-12.2.0-1/bin`
+* Alternative closed source toolchain Download [MRS_Toolchain_Linux_x64_V1.50.tar.xz](http://file.mounriver.com/tools/MRS_Toolchain_Linux_x64_V1.50.tar.xz)
   * Extract the archive and install it like described in the README
   * Alternatively you can download [MounRiver_Studio_Community_Linux_x64_V120.tar.xz](http://file.mounriver.com/upgrade/MounRiver_Studio_Community_Linux_x64_V120.tar.xz)
     * Extract the archive and install it like described in the README
