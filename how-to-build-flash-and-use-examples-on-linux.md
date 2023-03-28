@@ -1,6 +1,10 @@
 # How to build flash and use examples on Linux with shell
 
-## Build the firmware source code for HydraUSB3(CH569W MCU) with MRS_Toolchain_Linux_x64_V1.50(Toolchain&Debugger) or MounRiver_Studio_Community_Linux_x64_V120(RISC-V IDE Community) from shell
+## Build the firmware source code for HydraUSB3(CH569W MCU)
+Toolchain available and compatible:
+* Open source GCC RISC-V v12.2.0 toolchain https://github.com/hydrausb3/riscv-none-elf-gcc-xpack/releases
+* MRS_Toolchain_Linux_x64_V1.50 (Toolchain&Debugger)
+* MounRiver_Studio_Community_Linux_x64_V120 (RISC-V IDE Community) from shell
 ### Prerequisites
 * Tested on Ubuntu x64 22.04 LTS & 20.04 LTS(does not work on ArchLinux)
 * Download open source GCC RISC-V v12.2.0 from https://github.com/hydrausb3/riscv-none-elf-gcc-xpack/releases
