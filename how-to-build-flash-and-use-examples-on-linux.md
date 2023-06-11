@@ -12,13 +12,13 @@ Toolchain available and compatible:
   * `PATH=$PATH:~/xpack-riscv-none-elf-gcc-12.2.0-1/bin`
 * Alternative closed source toolchain Download [MRS_Toolchain_Linux_x64_V1.50.tar.xz](http://file.mounriver.com/tools/MRS_Toolchain_Linux_x64_V1.50.tar.xz)
   * Extract the archive and install it like described in the README
+  * Add the path to "RISC-V Embedded GCC" bin directory for **MRS_Toolchain_Linux_x64_V1.50**
+    * `PATH=$PATH:~/MRS_Toolchain_Linux_x64_V1.50/RISC-V\ Embedded\ GCC/bin`
   * Alternatively you can download [MounRiver_Studio_Community_Linux_x64_V120.tar.xz](http://file.mounriver.com/upgrade/MounRiver_Studio_Community_Linux_x64_V120.tar.xz)
     * Extract the archive and install it like described in the README
+    * Add the path to "RISC-V Embedded GCC" bin directory for **MounRiver_Studio_Community_Linux_x64_V120**
+      * `PATH=$PATH:~/MounRiver_Studio_Community_Linux_x64_V120/MRS_Community/toolchain/RISC-V\ Embedded\ GCC/bin`
 * Start a Terminal emulator
-* Add the path to "RISC-V Embedded GCC" bin directory for **MRS_Toolchain_Linux_x64_V1.50**
-  * `PATH=$PATH:~/MRS_Toolchain_Linux_x64_V1.50/RISC-V\ Embedded\ GCC/bin`
-  * Alternatively add the path to "RISC-V Embedded GCC" bin directory for **MounRiver_Studio_Community_Linux_x64_V120**
-    * `PATH=$PATH:~/MounRiver_Studio_Community_Linux_x64_V120/MRS_Community/toolchain/RISC-V\ Embedded\ GCC/bin`
 * Prerequisites
   * Install git
     * `sudo apt install git`
