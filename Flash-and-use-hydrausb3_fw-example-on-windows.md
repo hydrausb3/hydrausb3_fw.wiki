@@ -1,4 +1,6 @@
 # Flash and use hydrausb3_fw example on windows
+Latest Pre-built binaries archive for wch-ch56x-isp is available on https://github.com/hydrausb3/wch-ch56x-isp/releases
+* So you can download it and extract it (with 7-Zip ...) and skip steps [`Prerequisites`](https://github.com/hydrausb3/hydrausb3_fw/wiki/Flash-and-use-hydrausb3_fw-example-on-windows/_edit#prerequisites) / [`Clone & build wch-ch56x-isp`](https://github.com/hydrausb3/hydrausb3_fw/wiki/Flash-and-use-hydrausb3_fw-example-on-windows/_edit#clone--build-wch-ch56x-isp)
 
 ## Prerequisites
 * Start `mingw64`
