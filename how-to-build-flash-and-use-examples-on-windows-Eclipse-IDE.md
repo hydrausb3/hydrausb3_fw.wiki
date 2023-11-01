@@ -37,6 +37,6 @@ By default mingw64 directory with home/user is in C:\msys64 (if you have respect
     * Right click on the highlighted project and choose `Build Project` or `Build Projects`
     * If all is ok the project shall build fine and display in `Console` "Build Finished. 0 errors, 0 warnings."
 
-## Flash and use hydrausb3_fw example(s) with wch-ch56x-isp with [MSYS2/MINGW64](https://www.msys2.org/)
+## Flash and use hydrausb3_fw example(s) with wch-ch56x-isp
 
 See https://github.com/hydrausb3/hydrausb3_fw/wiki/Flash-and-use-hydrausb3_fw-example-on-windows
