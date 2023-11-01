@@ -1,3 +1,6 @@
+# Flash and use hydrausb3_fw example on Linux
+Latest Pre-built binaries archive for wch-ch56x-isp is available for Ubuntu on https://github.com/hydrausb3/wch-ch56x-isp/releases
+* So you can download it and extract it (with 7-Zip ...) and skip steps [Prerequisites](https://github.com/hydrausb3/hydrausb3_fw/wiki/Flash-and-use-hydrausb3_fw-example-on-Linux/_edit#prerequisites) / [Clone wch-ch56x-isp repository with git](https://github.com/hydrausb3/hydrausb3_fw/wiki/Flash-and-use-hydrausb3_fw-example-on-Linux/_edit#clone-wch-ch56x-isp-repository-with-git) & [Build wch-ch56x-isp code](https://github.com/hydrausb3/hydrausb3_fw/wiki/Flash-and-use-hydrausb3_fw-example-on-Linux/_edit#build-wch-ch56x-isp-code)
 Flash and use hydrausb3_fw example on Linux
 
 # Prerequisites
