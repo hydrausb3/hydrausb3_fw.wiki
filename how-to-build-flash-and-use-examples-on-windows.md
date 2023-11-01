@@ -41,6 +41,6 @@ git clone --recursive https://github.com/hydrausb3/hydrausb3_fw.git
   * `make clean all`
 * The flashable firmware with `wch-ch56x-isp` (*.bin) is available in `~/hydrausb3_fw/HydraUSB3_Blink_ULED/build/HydraUSB3_Blink_ULED.bin`
 
-## Flash and use hydrausb3_fw example(s)
+## Flash and use hydrausb3_fw example(s) with `wch-ch56x-isp`
 
 See https://github.com/hydrausb3/hydrausb3_fw/wiki/Flash-and-use-hydrausb3_fw-example-on-windows
