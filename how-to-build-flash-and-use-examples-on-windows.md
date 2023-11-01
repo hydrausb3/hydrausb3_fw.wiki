@@ -43,18 +43,4 @@ git clone --recursive https://github.com/hydrausb3/hydrausb3_fw.git
 
 ## Flash and use hydrausb3_fw example(s)
 
-### Prerequisites
-* Start `mingw64`
-* Install pkg-config and libusb-1.0-0-dev
-  * `pacman -S mingw-w64-x86_64-pkgconf mingw-w64-x86_64-libusb`
-
-### Clone & build wch-ch56x-isp
-* Start `mingw64`
-```
-cd ~
-git clone --recursive https://github.com/hydrausb3/wch-ch56x-isp.git
-cd wch-ch56x-isp
-make clean all
-```
-### Flash and use hydrausb3_fw example
 See https://github.com/hydrausb3/hydrausb3_fw/wiki/Flash-and-use-hydrausb3_fw-example-on-windows
