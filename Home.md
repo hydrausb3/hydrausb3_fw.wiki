@@ -7,7 +7,7 @@ See also following links:
 * https://github.com/hydrausb3/hydrausb3_fw
 * Join Official HydraUSB3 Discord Server: https://discord.gg/6DCVURV5c2
 
-## HydraUSB3 GreHack 2022 (https://grehack.fr/2022/)
+## HydraUSB3 GreHack 2022
 
 Talk
 * https://github.com/hydrausb3/grehack22
